@@ -1,0 +1,349 @@
+/* RESET PADRÃO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff; /* Fundo branco puro para passar higiene e clareza */
+    font-family: Arial, sans-serif;
+    color: #2b3a4a; /* Um cinza-azulado escuro e muito elegante */
+    overflow-x: hidden;
+}
+
+/* BARRA DO TOPO MEDICA PREMIUM */
+.topo-odonto {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid rgba(43, 58, 74, 0.06);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-odonto {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 4px;
+    color: #1a2e40; /* Azul safira escuro */
+}
+
+.logo-odonto span {
+    font-weight: bold;
+    color: #4a90e2; /* Azul brilhante na logo */
+}
+
+.links-odonto a {
+    text-decoration: none;
+    color: #4a5a6a;
+    margin: 0 15px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.links-odonto a:hover {
+    color: #4a90e2;
+}
+
+/* ÁREA DE ABERTURA (HERO) */
+.banner-odonto {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 140px 8% 60px 8%;
+    gap: 50px;
+    /* Fundo com um leve toque azulado escondido ao fundo */
+    background: radial-gradient(circle at 85% 30%, rgba(74, 144, 226, 0.04) 0%, transparent 55%);
+}
+
+.banner-odonto-texto {
+    max-width: 560px;
+}
+
+.banner-odonto-texto .tag-odonto {
+    color: #4a90e2;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.banner-odonto-texto h1 {
+    font-size: 3.2rem;
+    font-weight: 300; /* Letra fina clássica de saúde estética */
+    line-height: 1.25;
+    color: #1a2e40;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+.banner-odonto-texto p {
+    color: #5a6a7a;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+/* Botão elegante azul com brilho sutil */
+.btn-odonto {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1a2e40; /* Azul profundo */
+    padding: 16px 35px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(26, 46, 64, 0.15);
+}
+
+.btn-odonto:hover {
+    background-color: #4a90e2; /* Muda para o azul brilhante */
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(74, 144, 226, 0.2);
+}
+
+/* Área da imagem com o arco arquitetônico de luxo */
+.banner-odonto-imagem {
+    flex: 1;
+    max-width: 450px;
+    display: flex;
+    justify-content: center;
+}
+
+.banner-odonto-imagem img {
+    width: 100%;
+    height: auto;
+    border-radius: 200px 200px 0 0; /* Arco total no topo, passando sofisticação */
+    box-shadow: 0 15px 35px rgba(26, 46, 64, 0.06);
+}
+
+/* Celular */
+@media (max-width: 768px) {
+    .banner-odonto {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 140px;
+    }
+    .links-odonto { display: none; }
+    .banner-odonto-texto h1 { font-size: 2.2rem; }
+    .banner-odonto-imagem { max-width: 260px; }
+}
+
+/* 4. SEÇÃO DE ESPECIALIDADES (ODONTO GRADE) */
+.secao-especialidades {
+    width: 100%;
+    padding: 100px 8%;
+    background-color: #f7f9fb; /* Um fundo cinza-claro azulado sutil */
+    text-align: center;
+}
+
+.bloco-titulo-odonto {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 60px auto;
+}
+
+.bloco-titulo-odonto h2 {
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: #1a2e40;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.bloco-titulo-odonto p {
+    color: #5a6a7a;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Organiza as 3 caixas lado a lado */
+.grade-especialidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* O card odonto com fundo branco puro */
+.card-odonto {
+    background-color: #ffffff;
+    padding: 45px 35px;
+    border-radius: 8px;
+    text-align: left;
+    border: 1px solid rgba(74, 144, 226, 0.05); /* Borda quase invisível */
+    transition: all 0.4s ease;
+}
+
+/* O TRUQUE: Ao passar o mouse, a bordinha safira acende e o card sobe */
+.card-odonto:hover {
+    transform: translateY(-5px);
+    border-color: #4a90e2; /* Acende o azul safira brilhante */
+    box-shadow: 0 15px 30px rgba(74, 144, 226, 0.08);
+}
+
+.tag-especialidade {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #4a90e2;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.card-odonto h3 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1a2e40;
+    margin-bottom: 15px;
+}
+
+.card-odonto p {
+    color: #5a6a7a;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* 5. SEÇÃO MANIFESTO ODONTO */
+.secao-manifesto-odonto {
+    width: 100%;
+    padding: 120px 8%;
+    background-color: #ffffff; /* Fundo branco puro */
+    text-align: center;
+    border-top: 1px solid rgba(43, 58, 74, 0.05);
+}
+
+.manifesto-odonto-conteudo {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.sub-manifesto-odonto {
+    color: #4a90e2;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.manifesto-odonto-conteudo h2 {
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: #1a2e40;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.manifesto-odonto-conteudo p {
+    color: #5a6a7a;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    font-style: italic; /* Dá o tom profissional e refinado */
+}
+
+/* 6. RODAPÉ ODONTOLÓGICO */
+.rodape-odonto {
+    width: 100%;
+    background-color: #f7f9fb; /* Encerra com o fundo cinza-claro azulado */
+    padding: 70px 8% 25px 8%;
+    border-top: 1px solid rgba(43, 58, 74, 0.08);
+}
+
+.conteudo-rodape-odonto {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(43, 58, 74, 0.05);
+}
+
+.coluna-odonto {
+    flex: 1;
+    min-width: 220px;
+}
+
+.coluna-odonto h3 {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 3px;
+    color: #1a2e40;
+    margin-bottom: 15px;
+}
+
+.coluna-odonto h3 span {
+    font-weight: bold;
+    color: #4a90e2;
+}
+
+.coluna-odonto h4 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1a2e40;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.coluna-odonto p {
+    color: #5a6a7a;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+.redes-odonto-final {
+    margin-top: 15px;
+}
+
+.redes-odonto-final a {
+    text-decoration: none;
+    color: #4a90e2;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.redes-odonto-final a:hover {
+    color: #1a2e40;
+}
+
+/* COPYRIGHT FINAL */
+.copyright-odonto {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.copyright-odonto p {
+    color: #9aabaa;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+/* ROLAGEM SUAVE INTEGRADA */
+html {
+    scroll-behavior: smooth;
+}
